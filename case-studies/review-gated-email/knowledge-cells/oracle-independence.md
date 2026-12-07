@@ -1,7 +1,7 @@
 # KC-003: Oracle Independence
 
 > **Type:** Analysis  
-> **Status:** Draft  
+> **Status:** Final  
 > **Author:** Radosław Żak-Brodalko with an AI co-pilot  
 > **Date:** 2026-12-07  
 > **Tags:** `#anselm` `#verification` `#oracle` `#testing`

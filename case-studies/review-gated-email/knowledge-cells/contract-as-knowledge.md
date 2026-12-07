@@ -1,7 +1,7 @@
 # KC-002: The Contract as a Knowledge Cell
 
 > **Type:** Design  
-> **Status:** Draft  
+> **Status:** Final  
 > **Author:** Radosław Żak-Brodalko with an AI co-pilot  
 > **Date:** 2026-12-07  
 > **Tags:** `#anselm` `#knowledge-cell` `#contract` `#verification`

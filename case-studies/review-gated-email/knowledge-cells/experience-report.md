@@ -1,7 +1,7 @@
 # KC-001: Experience Report — Four Rounds of Measurement
 
 > **Type:** Experience Report  
-> **Status:** Draft  
+> **Status:** Final  
 > **Author:** Radosław Żak-Brodalko with an AI co-pilot  
 > **Date:** 2026-12-07  
 > **Tags:** `#anselm` `#experience` `#email` `#verification`
