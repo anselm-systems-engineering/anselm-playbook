@@ -65,6 +65,14 @@ anselm-playbook/
 │   │       ├── ai-perspective.md
 │   │       └── recommendations.md
 │   │
+│   ├── review-gated-email/      # Contract, enforcement, verification
+│   │   ├── README.md
+│   │   └── knowledge-cells/
+│   │       ├── experience-report.md
+│   │       ├── contract-as-knowledge.md
+│   │       ├── oracle-independence.md
+│   │       └── limitations.md
+│   │
 │   └── business-cases/          # Success references
 │       ├── README.md
 │       └── financial-sector-log-collector.md
@@ -112,6 +120,7 @@ Review [case-studies/](case-studies/) for real-world ANSELM applications. Each c
 | Case Study | Domain | AI Model | Key Insight |
 | ---------- | ------ | -------- | ----------- |
 | [Regulatory DMS](case-studies/regulatory-dms/) | Public Sector | Claude | First ANSELM case study, co-authored with AI |
+| [Review-Gated Email](case-studies/review-gated-email/) | AI Tooling | Fresh agent sessions | A contract holds only where it is tested |
 
 *Want to add your case study? See [CONTRIBUTING.md](CONTRIBUTING.md)*
 
